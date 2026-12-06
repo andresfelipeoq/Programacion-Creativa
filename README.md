@@ -2,7 +2,7 @@
 
 # Programación Creativa
 
-https://andresfelipeoq.github.io/Programaci-n-Creativa-/
+https://andresfelipeoq.github.io/Programacion-Creativa/
 
 **Sitio web interactivo con dos cursos: Programación Creativa I y Programación Creativa II.**
 
