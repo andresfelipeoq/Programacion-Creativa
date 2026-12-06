@@ -2,6 +2,8 @@
 
 # Programación Creativa
 
+https://andresfelipeoq.github.io/Programaci-n-Creativa-/
+
 **Sitio web interactivo con dos cursos: Programación Creativa I y Programación Creativa II.**
 
 Docente: Ingeniero de Software Andrés Felipe Osorio Quintero
@@ -79,28 +81,3 @@ Proyecto construido con **HTML5**, **CSS3** y **JavaScript** puro, sin librería
 - **Canvas API:** `getContext("2d")`, `clearRect`, `arc`, `moveTo`, `lineTo`, `fill`, `stroke` y `requestAnimationFrame` para el fondo animado.
 - **Otros:** `Math.random`, `Math.hypot`, `matchMedia` y una función `esc` que escapa caracteres especiales antes de insertar texto.
 
-## Estructura
-
-```text
-programacion-creativa/
-├── index.html     Estructura de la página
-├── styles.css     Estilos, variables, temas por curso y diseño responsive
-├── script.js      Datos de los cursos y comportamiento
-└── README.md      Documentación
-```
-
-## Editar el contenido
-
-El texto está en el objeto `C` de `script.js`. Cada tema tiene esta forma:
-
-```js
-L("Nombre del tema", "Qué es", "Por qué importa hacia el futuro")
-```
-
----
-
-<div align="center">
-
-*Programar es crear: cada línea de código es un trazo.*
-
-</div>
