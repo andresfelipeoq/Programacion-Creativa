@@ -14,7 +14,7 @@ Docente: Ingeniero de Software Andrés Felipe Osorio Quintero
 
 ---
 
-## Descripción
+
 
 Página web dinámica y responsive con dos botones principales, uno por curso. Programación Creativa I usa una paleta azul y Programación Creativa II una paleta verde, ambas sobre fondo blanco. Cada curso muestra sus unidades como botones desplegables con sus temas, y cada tema explica qué es y por qué seguirá siendo importante hacia el futuro.
 
